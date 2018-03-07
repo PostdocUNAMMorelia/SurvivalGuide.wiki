@@ -12,6 +12,12 @@ In all official settings, be careful to **always use the same signature**.  Do n
 
 ## Immigration Office
 
+Ideally, you will only make three trips.  The last two involve giving fingerprints and picking up your temporary residence id and CURP.
+
+### Documents to present on the first visit
+
+
+
 ## Official procedures
 
 ### CURP

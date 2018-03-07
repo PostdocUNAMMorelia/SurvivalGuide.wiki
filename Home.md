@@ -6,11 +6,17 @@ The sections will eventually branch out, but here is a start.
 
 ## Before Arriving
 
+## General advice
+
+In all official settings, be careful to **always use the same signature**.  Do not, for example, sign your name and family name in some situations and just your family name in others.
+
 ## Immigration Office
 
 ## Official procedures
 
 ### CURP
+
+You should ask for you CURP on your last visit to the Immigration office.  This will require you to make a photocopy of the newly acquired temporary residence id (most easily achieved at the nearby Hiperlumen).
 
 ### RFC
 
@@ -27,3 +33,7 @@ After filling your data, you arrive at the section where you fill your incomes. 
 You will need a CURP and RFC (see the section on Official procedures on how to obtain these).
 
 ### SNI
+
+## Reentering the country
+
+After obtaining a temporary residence permit, make sure to always reenter as a student with a temporary residence permit.  To the best of our knowledge, you still need to fill in the immigration form (which is apparently used for statistical purposes).

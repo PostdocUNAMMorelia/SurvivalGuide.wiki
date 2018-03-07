@@ -38,7 +38,19 @@ After filling your data, you arrive at the section where you fill your incomes. 
 
 You will need a CURP and RFC (see the section on Official procedures on how to obtain these).
 
+[CVU login page](https://miic.conacyt.mx/generador-view-angular/index.html?application=CVU#/login)
+
 ### SNI
+
+You need to fill out your CVU before starting on SNI.
+
+[SNI login page](https://miic.conacyt.mx/generador-view-angular/index.html?application=SNI#/login)
+
+#### March 2018 call
+
+[SNI call document](https://miic.conacyt.mx/generador-view-angular/index.html?application=SNI#/login)
+
+This documents contains the link to the rules and regulations (Reglamento), including the amount of the grants and minimal requirements.
 
 ## Reentering the country
 

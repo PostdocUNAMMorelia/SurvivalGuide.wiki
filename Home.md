@@ -6,6 +6,10 @@ The sections will eventually branch out, but here is a start.
 
 ## Before Arriving
 
+Suggested copies of documents:
+* X copies of passport,
+* ...
+
 ## General advice
 
 In all official settings, be careful to **always use the same signature**.  Do not, for example, sign your name and family name in some situations and just your family name in others.
@@ -16,7 +20,8 @@ Ideally, you will only make three trips.  The last two involve giving fingerprin
 
 ### Documents to present on the first visit
 
-
+* Copy of passport,
+* ...
 
 ## Official procedures
 

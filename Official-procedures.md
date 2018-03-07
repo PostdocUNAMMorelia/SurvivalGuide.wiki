@@ -21,9 +21,15 @@ Fill out the online form (add link).
 
 ## CURP
 
+**Prerequisites**:
+* Temporary residence id
+
 You should ask for you CURP on your last visit to the Immigration office.  This will require you to make a photocopy of the newly acquired temporary residence id (most easily achieved at the nearby Hiperlumen).
 
 ## RFC
+
+**Prerequisites**:
+* CURP
 
 An RFC number can be obtained through the form [Inscripción en el RFC de personas físicas con CURP](https://www.gob.mx/tramites/ficha/inscripcion-en-el-rfc-de-personas-fisicas-con-curp/SAT746)
 

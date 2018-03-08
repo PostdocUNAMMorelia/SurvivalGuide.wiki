@@ -28,6 +28,8 @@ You should ask for you CURP on your last visit to the Immigration office.  This 
 
 ## RFC
 
+Only needed if you are applying for SNI.
+
 **Prerequisites**:
 * CURP
 

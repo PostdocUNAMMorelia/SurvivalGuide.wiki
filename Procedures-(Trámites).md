@@ -1,1 +1,0 @@
-Section dedicated to procedures.

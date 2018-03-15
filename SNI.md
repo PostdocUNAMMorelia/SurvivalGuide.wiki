@@ -19,10 +19,10 @@ Check whether the correct information (and all relevant papers) got imported fro
 ## 4. Completar producción
 
 Information to add to papers:
--
+* ...
 
 Information to add to software:
--
+* ...
 
 ## 5. Anexos de la producción CyT 
 

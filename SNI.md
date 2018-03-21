@@ -1,5 +1,7 @@
 # General information
 
+The call for SNI grants usually comes out sometime in February or March and is for funding starting with the following calendar year.  It is not retroactive.
+
 ***
 
 # Application sections

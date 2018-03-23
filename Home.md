@@ -14,7 +14,15 @@ Suggested copies of documents:
 
 In all official settings, be careful to **always use the same signature**.  Do not, for example, sign your name and family name in some situations and just your family name in others.
 
-## Bank
+## Banks
+
+### Bancomer
+
+It's unlikely anyone would recommend this bank.  It used to be the case that you'd need to have an account with them to apply for SNI, but submitting a bank account was not necessary this year (at application time).
+
+### Scotiabank
+
+This bank requires you to present a renting contract (or possibly homeownership) to open a bank account.
 
 ## Grants
 
